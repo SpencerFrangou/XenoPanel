@@ -12,3 +12,9 @@ examples/results/
 .Rproj.user/
 __pycache__/
 .DS_Store
+
+# IDE
+.idea/
+.Rproj.user/
+*.Rproj
+.vscode/
