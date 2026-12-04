@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: XenoPanel
+title: "XenoPanel: pathway, network and species-resolved analysis of targeted transcriptomic panels from xenografts"
 abstract: >-
   A configuration-driven analysis toolkit for targeted transcriptomic panels:
   species cross-reactivity masking, differential expression, a
