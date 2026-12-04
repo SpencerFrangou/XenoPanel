@@ -23,6 +23,9 @@ way that can change results, a major release changes the configuration format or
   repeats monthly against current CRAN and Bioconductor releases.
 - `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, issue templates, `docs/statement_of_need.md`.
 
+### Changed
+- CI: actions/checkout v5 and actions/setup-python v6 (Node 24 runners); Dependabot configured for monthly GitHub Actions updates.
+
 ### Fixed
 - The run banner and the Python plotting script still said "DriverMap toolkit" after the rename to XenoPanel.
 - `have()` reported an installed package that failed to load (igraph without the GLPK system library on
