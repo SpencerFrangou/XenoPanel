@@ -1,0 +1,40 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "XenoPanel",
+  "description": "Configuration-driven analysis pipeline for targeted transcriptomic panels (DriverMap and comparable assays) from xenografts: per-feature species cross-reactivity estimation from a dilution series with an exclusion mask, edgeR quasi-likelihood differential expression with QC, an exact heritable/environmental decomposition of expression change across culture, tissue and explant, and network entropy and pathway activity scoring (SCENT, singscore, PROGENy, CollecTRI). R package with an optional Python plotting layer.",
+  "identifier": "https://doi.org/10.5281/zenodo.23768220",
+  "codeRepository": "https://github.com/SpencerFrangou/XenoPanel",
+  "issueTracker": "https://github.com/SpencerFrangou/XenoPanel/issues",
+  "url": "https://spencerfrangou.github.io/XenoPanel/",
+  "softwareHelp": "https://spencerfrangou.github.io/XenoPanel/",
+  "readme": "https://github.com/SpencerFrangou/XenoPanel#readme",
+  "license": "https://spdx.org/licenses/MIT",
+  "programmingLanguage": ["R", "Python"],
+  "runtimePlatform": "R 4.3+",
+  "operatingSystem": ["macOS", "Windows", "Linux"],
+  "applicationCategory": "Bioinformatics",
+  "keywords": ["targeted RNA panel", "DriverMap", "xenograft", "patient-derived xenograft", "species cross-reactivity", "differential expression", "edgeR", "network entropy", "pathway activity", "transcriptomics"],
+  "dateCreated": "2026-10-29",
+  "datePublished": "2026-10-29",
+  "developmentStatus": "active",
+  "isPartOf": "https://bio.tools/xenopanel",
+  "softwareRequirements": ["yaml", "edgeR", "limma", "igraph", "singscore", "decoupleR", "progeny", "vegan"],
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0008-1125-4053",
+      "givenName": "Spencer W.",
+      "familyName": "Frangou",
+      "affiliation": {
+        "@type": "Organization",
+        "@id": "https://ror.org/01pbdzh19",
+        "name": "Department of Cell and Cancer Biology, The University of Toledo"
+      }
+    }
+  ],
+  "maintainer": {"@id": "https://orcid.org/0009-0008-1125-4053"},
+  "funder": {"@type": "Organization", "@id": "https://ror.org/01pbdzh19", "name": "The University of Toledo"},
+  "relatedLink": ["https://bio.tools/xenopanel", "https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/SpencerFrangou/XenoPanel", "https://orcid.org/0009-0008-1125-4053"],
+  "referencePublication": "https://doi.org/10.5281/zenodo.23768220"
+}

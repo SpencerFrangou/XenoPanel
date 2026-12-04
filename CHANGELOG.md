@@ -8,6 +8,7 @@ way that can change results, a major release changes the configuration format or
 ## [Unreleased]
 
 ### Added
+- `codemeta.json` (CodeMeta 3.0) describing the software for Software Heritage and other aggregators; citation block, structured data and canonical link on the documentation site.
 - `.zenodo.json` so that every GitHub release is archived on Zenodo with the full title, description, keywords, related identifiers, references and community; descriptive title in `CITATION.cff` to match the Zenodo record.
 - XenoPanel is now an installable R package: `DESCRIPTION`, `NAMESPACE` and help pages were added, the
   pipeline moved into `xenopanel_run(cfg_path)` (`R/pipeline.R`), and `run.R` is a thin wrapper around it.
