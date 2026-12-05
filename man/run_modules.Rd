@@ -22,11 +22,11 @@ run_entropy_pathways(cfg, de, samples, out_dir, project_dir)
   \item{samples}{Sample sheet as returned by \code{read_samples}.}
   \item{mask}{Character vector of feature IDs to remove before differential expression, or
   \code{NULL}.}
-  \item{de}{The list returned by \code{run_qc_de} (normalised matrices and fits).}
+  \item{de}{The list returned by \code{run_qc_de} (normalized matrices and fits).}
 }
 \value{
 \code{run_crossreactivity} returns the exclusion mask (character vector); \code{run_qc_de}
-returns a list with the normalised matrices, fits and contrast tables; the other two return
+returns a list with the normalized matrices, fits and contrast tables; the other two return
 \code{NULL} invisibly. All four write CSV tables into \code{out_dir}.
 }
 \description{

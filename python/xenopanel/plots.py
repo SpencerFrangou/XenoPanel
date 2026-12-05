@@ -38,7 +38,7 @@ def volcano(de, contrast="", fdr=0.05, lfc=np.log2(1.5), ax=None):
 
 
 def decomposition_scatter(dec, ax=None):
-    """Heritable vs environmental component, coloured by class."""
+    """Heritable vs environmental component, colored by class."""
     fig = None
     if ax is None:
         fig, ax = plt.subplots(figsize=(5, 4.6))

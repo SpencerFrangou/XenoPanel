@@ -34,7 +34,7 @@ way that can change results, a major release changes the configuration format or
 ## [1.0.0] - 2026-10-29
 
 First public release: cross-reactivity estimation and exclusion mask from a dilution series; QC, TMM
-normalisation and edgeR quasi-likelihood differential expression with TREAT; heritable/environmental
+normalization and edgeR quasi-likelihood differential expression with TREAT; heritable/environmental
 decomposition over three states; transcriptome diversity, network entropy (SCENT, CCAT), singscore, PROGENy
 and CollecTRI activity; YAML configuration; synthetic example with recovery test; optional Python plotting
 layer; GitHub Pages site. Archived at Zenodo, DOI 10.5281/zenodo.23768221.

@@ -14,13 +14,13 @@ XenoPanel analyses targeted RNA panel data from xenografts and cell lines: it es
 mouse (host) cross-reactivity, runs edgeR differential expression, splits each gene's change into
 heritable and environmental parts, and scores network entropy and pathway activity, all from one YAML file.
 
-A configuration-driven pipeline for analysing targeted transcriptomic panel
+A configuration-driven pipeline for analyzing targeted transcriptomic panel
 data (DriverMap and comparable targeted RNA assays). It takes a count matrix
 and a sample sheet in a documented format and runs four analysis modules that
 can each be switched on or off:
 
 1. **Cross-reactivity** — when a panel built for one species is applied to a
-   mixed sample (for example a human tumour growing in a mouse), estimate the
+   mixed sample (for example a human tumor growing in a mouse), estimate the
    fraction of each feature's signal that comes from the second species, from
    a dilution series, and build an exclusion mask.
 2. **QC + differential expression** — input validation, expression filtering

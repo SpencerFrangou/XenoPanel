@@ -29,7 +29,7 @@ can be opened as issues (label `question`). Expect a reply within a week.
 4. Keep the analysis deterministic (fixed seeds, no network access during a run) and keep research data out
    of the repository.
 5. Add or extend a check in `tests/test_recovery.R` for the change, add a line under `Unreleased` in
-   `CHANGELOG.md`, and update `USAGE.md`, `docs/INPUT_FORMAT.md` or `config.example.yaml` if the behaviour,
+   `CHANGELOG.md`, and update `USAGE.md`, `docs/INPUT_FORMAT.md` or `config.example.yaml` if the behavior,
    an input or a configuration key changed.
 6. Open a pull request. The GitHub Actions workflow runs the recovery test on Linux, macOS and Windows.
 
@@ -39,10 +39,10 @@ the effect.
 
 ## Code style
 
-The R code is organised as one file per module, each exposing a single `run_<module>()` entry point called
+The R code is organized as one file per module, each exposing a single `run_<module>()` entry point called
 from `run.R`, with shared helpers in `R/io.R`. Follow the existing style, keep configuration keys documented
 in `config.example.yaml`, and fail early with a clear message (`die()`) when an input or a package is missing.
 
-## Licence
+## License
 
-By contributing you agree that your contribution is licensed under the MIT licence of this repository.
+By contributing you agree that your contribution is licensed under the MIT license of this repository.

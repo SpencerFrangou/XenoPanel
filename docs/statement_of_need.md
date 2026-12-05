@@ -2,14 +2,14 @@
 
 Targeted transcriptomic panels such as DriverMap measure a defined gene set by multiplexed primer-based
 amplification. They are inexpensive, sensitive at low input and well suited to small or difficult samples,
-which makes them attractive for xenograft and patient-derived xenograft studies in which human tumour cells
+which makes them attractive for xenograft and patient-derived xenograft studies in which human tumor cells
 grow in a mouse host. Two analysis problems follow that a general RNA-seq pipeline does not solve. The first is
 species cross-reactivity: primers designed for human transcripts can amplify mouse template, so part of a
-measured value may come from the host rather than the tumour. Read-level tools that assign reads to a species
+measured value may come from the host rather than the tumor. Read-level tools that assign reads to a species
 by alignment (XenofilteR, Disambiguate, BBSplit, Xenome) cannot be applied, because panel data arrive as
 amplicon counts per feature rather than as reads with a genomic origin, and the degree of cross-reactivity
 is a property of each primer pair that must be measured. The second problem arises once the counts are clean:
-when the same cells are profiled in culture, in a tumour and again after explant, the change in a gene
+when the same cells are profiled in culture, in a tumor and again after explant, the change in a gene
 between culture and tissue can be split exactly into a part the cells carry with them and a part imposed by
 the tissue, and that split answers a different question from a differential-expression list.
 
@@ -22,14 +22,14 @@ metrics. The decomposition module applies an additive identity over three states
 to classify each gene's change as heritable, environmental or mixed, with optional attribution to the tissue
 site. The entropy and pathway module scores transcriptome diversity, network entropy (SCENT signalling
 entropy rate and CCAT), signature activity (singscore), PROGENy pathway activity and CollecTRI transcription
-factor activity, so that a tumour's state can be described as a whole and not only gene by gene.
+factor activity, so that a tumor's state can be described as a whole and not only gene by gene.
 
 Inputs, contrasts, thresholds and modules are declared in a YAML file; nothing is specific to one experiment.
 The R core writes CSV tables and a session record, and an optional Python layer draws figures from those
 tables without recomputing anything. A synthetic example with planted truth and a recovery test are included,
 so the pipeline can be installed, run and checked without any research data. XenoPanel was developed for a
 study of breast cancer lung relapse in the Zhang laboratory at the University of Toledo and is intended for
-any group analysing targeted panel data from mixed-species material.
+any group analyzing targeted panel data from mixed-species material.
 
 ## References
 

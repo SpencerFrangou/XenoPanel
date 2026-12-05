@@ -11,9 +11,9 @@ general RNA-seq pipeline is unlikely to solve on its own.
 
 The first is cross-species signal. A panel designed for one species does not
 simply stop amplifying because RNA from a second species is present. In a
-xenograft — for example, a human tumour growing in a mouse — some primers may
+xenograft — for example, a human tumor growing in a mouse — some primers may
 also amplify mouse template. Part of a measured value can therefore come from
-the host rather than the tumour. Before making biological comparisons, that
+the host rather than the tumor. Before making biological comparisons, that
 host-derived fraction needs to be estimated and the features with the worst
 cross-reactivity removed.
 
