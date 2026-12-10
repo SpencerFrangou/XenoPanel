@@ -174,10 +174,10 @@ starts with the version, run time, configuration checksum and package versions t
 
 If you use XenoPanel, please cite the archived release:
 
-> Frangou, S. W. (2026). *XenoPanel* (v1.0.0). Zenodo.
+> Frangou, S. W. (2026). *XenoPanel: pathway, network and species-resolved analysis of targeted transcriptomic panels from xenografts* (v1.1.0). Zenodo.
 > https://doi.org/10.5281/zenodo.23768220
 
-The DOI above represents all versions and resolves to the latest; the DOI of version 1.0.0 itself is
-10.5281/zenodo.23768221. A machine-readable `CITATION.cff` is included, so GitHub's "Cite this
+The DOI above represents all versions and resolves to the latest; the DOI of version 1.1.0 itself is
+10.5281/zenodo.25065227 (version 1.0.0: 10.5281/zenodo.23768221). A machine-readable `CITATION.cff` is included, so GitHub's "Cite this
 repository" button gives the same reference in APA and BibTeX. The tool is registered at
 [bio.tools/xenopanel](https://bio.tools/xenopanel).
