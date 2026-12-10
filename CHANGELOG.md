@@ -7,6 +7,10 @@ way that can change results, a major release changes the configuration format or
 
 ## [Unreleased]
 
+Nothing yet.
+
+## [1.1.0] - 2026-12-10
+
 ### Added
 - `validation/check_crossreactivity_fit.R`: held-out check of how well the two-arm cross-reactivity model reproduces the dilution-series mixtures, with a table, a figure and a summary paragraph.
 - `codemeta.json` (CodeMeta 3.0) describing the software for Software Heritage and other aggregators; citation block, structured data and canonical link on the documentation site.
@@ -39,5 +43,6 @@ decomposition over three states; transcriptome diversity, network entropy (SCENT
 and CollecTRI activity; YAML configuration; synthetic example with recovery test; optional Python plotting
 layer; GitHub Pages site. Archived at Zenodo, DOI 10.5281/zenodo.23768221.
 
-[Unreleased]: https://github.com/SpencerFrangou/XenoPanel/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/SpencerFrangou/XenoPanel/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/SpencerFrangou/XenoPanel/releases/tag/v1.1.0
 [1.0.0]: https://github.com/SpencerFrangou/XenoPanel/releases/tag/v1.0.0

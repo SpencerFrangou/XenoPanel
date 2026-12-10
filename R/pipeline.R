@@ -3,7 +3,7 @@
 
 `%||%` <- function(a, b) if (is.null(a)) b else a
 
-XENOPANEL_VERSION <- "1.1.0.dev"
+XENOPANEL_VERSION <- "1.1.0"
 
 #' Version string of the toolkit
 xenopanel_version <- function() XENOPANEL_VERSION

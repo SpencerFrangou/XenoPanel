@@ -1,7 +1,7 @@
 Package: XenoPanel
 Type: Package
 Title: Configuration-Driven Analysis of Targeted Transcriptomic Panels
-Version: 1.0.0.9000
+Version: 1.1.0
 Authors@R: person(given = "Spencer W.", family = "Frangou", role = c("aut", "cre"),
                   email = "spencer.frangou@utoledo.edu",
                   comment = c(ORCID = "0009-0008-1125-4053"))
