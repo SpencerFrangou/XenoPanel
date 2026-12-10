@@ -7,7 +7,7 @@ way that can change results, a major release changes the configuration format or
 
 ## [Unreleased]
 
-Nothing yet.
+- CI: current GitHub Actions versions (checkout 7, upload-artifact 7).
 
 ## [1.1.0] - 2026-12-10
 

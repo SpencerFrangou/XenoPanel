@@ -22,7 +22,7 @@ jobs:
     env:
       R_KEEP_PKG_SOURCE: no
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: r-lib/actions/setup-r@v2
         with:
           r-version: ${{ matrix.r }}
@@ -59,7 +59,7 @@ jobs:
           python3 -m pip install -r python/requirements.txt
           python3 python/plot_results.py examples/results
           ls examples/results/figures
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always() && matrix.os == 'ubuntu-latest'
         with:
           name: synthetic-results
