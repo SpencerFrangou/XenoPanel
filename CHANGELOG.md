@@ -11,6 +11,8 @@ Nothing yet.
 
 ## [1.1.0] - 2026-12-10
 
+Archived at Zenodo, DOI 10.5281/zenodo.25065227.
+
 ### Added
 - `validation/check_crossreactivity_fit.R`: held-out check of how well the two-arm cross-reactivity model reproduces the dilution-series mixtures, with a table, a figure and a summary paragraph.
 - `codemeta.json` (CodeMeta 3.0) describing the software for Software Heritage and other aggregators; citation block, structured data and canonical link on the documentation site.
